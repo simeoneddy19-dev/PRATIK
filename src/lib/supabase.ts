@@ -13,3 +13,4 @@ export const supabase =
     : null;
 
 export const backendConfigured = Boolean(supabase);
+
