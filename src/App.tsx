@@ -30,3 +30,20 @@ export default function App(){
     Découvrir les cours <ArrowRight size={17}/>
   </a>
 </section>
+
+</main>
+
+<footer>
+  <a className="brand" href="#">
+    <span className="brandmark">P</span>
+    <span>
+      PRATIK
+      <small>Aprann. Pratike. Reyisi.</small>
+    </span>
+  </a>
+  <span>© PRATIK — Plateforme éducative</span>
+  <span>Français · Kreyòl Ayisyen</span>
+</footer>
+</div>
+);
+}
