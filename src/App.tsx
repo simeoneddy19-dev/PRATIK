@@ -14,5 +14,19 @@ export default function App(){
  <section className="search-wrap"><div className="searchbox"><Search size={19}/><input value={search} onChange={e=>setSearch(e.target.value)} placeholder={copy.search}/><span>⌕</span></div><div className="quickcats"><span>Explorer :</span><a href="#courses">Comptabilité</a><a href="#courses">Économie</a><a href="#courses">Mathématiques</a><a href="#courses">Informatique</a></div></section>
  <section className="courses section" id="courses"><div className="section-head"><div><div className="eyebrow">APPRENDRE À SON RYTHME</div><h2>{copy.featured}</h2><p>Des contenus pour développer vos compétences, étape par étape.</p></div><a className="text-link" href="#access">Voir le catalogue <ArrowRight size={16}/></a></div><div className="course-grid">{filtered.map((c,i)=><article className="course" key={c.title}><div className={'course-art art'+i}><span>{c.tag}</span><BookOpen size={36}/><b>{['01','02','03'][i]}</b></div><div className="course-body"><div className="course-meta"><span>{c.category}</span><span>{c.level}</span></div><h3>{c.title}</h3><p className="teacher">{c.teacher}</p><div className="course-foot"><b>{c.price}</b><a href="#access" aria-label="Voir le cours"><ArrowRight size={18}/></a></div></div></article>)}</div>{filtered.length===0&&<p>Aucun cours ne correspond à votre recherche.</p>}</section>
  <section className="features section" id="features"><div className="section-head"><div><div className="eyebrow">L’APPRENTISSAGE AUTREMENT</div><h2>{copy.why}</h2><p>{copy.whySub}</p></div></div><div className="feature-grid"><div><span className="feature-icon"><BookOpen/></span><h3>{copy.subjects}</h3><p>Des parcours de comptabilité, économie, sciences, langues et bien d’autres disciplines.</p></div><div><span className="feature-icon orange"><Trophy/></span><h3>{copy.practice}</h3><p>Quiz, exercices et défis conçus pour renforcer la compréhension.</p></div><div><span className="feature-icon blue"><ChartNoAxesColumnIncreasing/></span><h3>{copy.progress}</h3><p>Visualisez les résultats, les compétences acquises et les prochaines étapes.</p></div></div></section>
- <section className="access" id="access"><div><div className="eyebrow">BIENTÔT À VOTRE PORTÉE</div><h2>Prêt à passer à la pratique ?</h2><p>La plateforme est en phase de construction. L’authentification et les services backend nécessitent la configuration du projet Supabase.</p></div><a className="primary" href="mailto:contact@pratik.example">Contacter l’équipe <ArrowRight size={17}/></a></section></main><footer><a className="brand" href="#"><span className="brandmark">P</span><span>PRATIK<small>Aprann. Pratike. Reyisi.</small></span></a><span>© PRATIK — Plateforme éducative</span><span>Français · Kreyòl Ayisyen</span></footer></div>
-}
+ 
+<section className="access" id="access">
+  <div>
+    <div className="eyebrow">BIENTÒT À VOTRE PORTÉE</div>
+    <h2>Prêt à apprendre avec PRATIK ?</h2>
+    <p>
+      PRATIK ap prepare yon espas kote ou kapab kreye kont,
+      konekte, suiv kou ou epi pratike.
+      Nou ap travay pou rann eksperyans aprantisaj la
+      disponib pou ou.
+    </p>
+  </div>
+  <a className="primary" href="#courses">
+    Découvrir les cours <ArrowRight size={17}/>
+  </a>
+</section>
